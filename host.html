@@ -1,0 +1,26 @@
+<Doctype html>
+<html>
+<head>
+<title>Factorial calculator </title>
+<input type="number" id="number input"placeholder ="Enter a number">
+<button onclick="calculate Factorial.()">cal</button
+<p id='resut'></p>
+<script>
+//javascript function to calculate factorial
+function factorial (n){
+if (n==0)//n==1)return 1;
+return n*factorial (n-1);
+}
+Function to read input and show result function calculate factorial(){
+const input=document.getelementById("num/input value")
+const num =parseInt(input);
+if (is nan (num)//num<0){
+document.get ElementById("result").inner Text="please enter a non negative number";
+return;
+}
+const result=factorial(num);
+document.getelement byId ("result").innertext='factorial of$(num)is $(result)';
+}
+</script>
+</body>
+</html>
